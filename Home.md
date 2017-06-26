@@ -1,5 +1,5 @@
 Welcome to the Firmware wiki!
-'''c++ 
+```c++ 
 void
 MulticopterPositionControl::control_non_manual(float dt)
 {
@@ -90,4 +90,4 @@ MulticopterPositionControl::control_non_manual(float dt)
 		control_position(dt);
 	}
 }
-'''
+```
