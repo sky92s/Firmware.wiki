@@ -1,5 +1,6 @@
 Welcome to the Firmware wiki!
-    `void
+'''c++ 
+void
 MulticopterPositionControl::control_non_manual(float dt)
 {
 	/* select control source */
@@ -88,4 +89,5 @@ MulticopterPositionControl::control_non_manual(float dt)
 	} else {
 		control_position(dt);
 	}
-}`
+}
+'''
